@@ -1,0 +1,27 @@
+{
+  "description": "一格勇者（One-Tile Hero）微信小游戏工程配置",
+  "packOptions": {
+    "ignore": []
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": false,
+    "enhance": false,
+    "postcss": false,
+    "minified": true,
+    "newFeature": true,
+    "autoAudits": false,
+    "checkInvalidKey": true,
+    "uploadWithSourceMap": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "compileType": "game",
+  "libVersion": "3.4.0",
+  "appid": "touristappid",
+  "projectname": "one-tile-hero",
+  "condition": {}
+}

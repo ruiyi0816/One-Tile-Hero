@@ -1,0 +1,22 @@
+{
+  "name": "one-tile-hero",
+  "version": "0.1.0",
+  "private": true,
+  "description": "《一格勇者》像素风竖屏 3x3 棋盘肉鸽微信小游戏（原生 TypeScript + Canvas 2D，双端兼容）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:web": "tsc --noEmit && vite build",
+    "build:wx": "tsc --noEmit && node scripts/build-wx.mjs",
+    "build": "npm run build:web && npm run build:wx"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
