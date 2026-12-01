@@ -216,7 +216,7 @@ export const RELIC_CATALOG: Record<RelicId, RelicDefinition> = {
     id: 'greed_emblem',
     name: '贪婪徽章',
     shortTag: '贪婪',
-    description: '金币 +50%，每攒 20 金币获 +2 盾',
+    description: '金币 +50%，每攒 20G 获 +2 盾',
     sprite: 'coin',
     accentColor: '#f7c948',
     maxStacks: 2,

@@ -85,9 +85,18 @@ export class ParticleSystem {
     scale = 1,
     duration = 0.72,
   ): void {
+    let adjustedY = y;
+    for (let attempt = 0; attempt < 4; attempt++) {
+      const collides = this.texts.some(
+        (existing) => Math.abs(existing.x - x) < 42 && Math.abs(existing.y - adjustedY) < 18,
+      );
+      if (!collides) break;
+      adjustedY -= 18;
+    }
+
     this.texts.push({
-      x: x + (Math.random() - 0.5) * 10,
-      y,
+      x: x + (Math.random() - 0.5) * 6,
+      y: adjustedY,
       vy: -42,
       text,
       color,
